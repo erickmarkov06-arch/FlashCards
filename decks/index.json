@@ -22,6 +22,11 @@
       "deckCount": 11
     },
     {
+      "name": "Physics",
+      "slug": "physics",
+      "deckCount": 4
+    },
+    {
       "name": "Spanish",
       "slug": "spanish",
       "deckCount": 2
@@ -518,6 +523,84 @@
       ],
       "cardCount": 12,
       "questionCount": 5
+    },
+    {
+      "id": "physics/electricity-and-magnetism-1-charge-and-current",
+      "path": "physics/electricity-and-magnetism-1-charge-and-current.json",
+      "title": "Electricity and Magnetism 1: Charge and Current",
+      "subject": "Physics",
+      "subjectSlug": "physics",
+      "description": "Static electricity, positive and negative charge, atoms, lightning, electric fields, current, ammeters, cells and batteries.",
+      "author": "L.M.",
+      "tags": [
+        "atoms",
+        "charge",
+        "circuits",
+        "current",
+        "electricity-and-magnetism",
+        "fields",
+        "models",
+        "static-electricity",
+        "year-8"
+      ],
+      "cardCount": 29,
+      "questionCount": 8
+    },
+    {
+      "id": "physics/electricity-and-magnetism-2-potential-difference-series-and-parallel",
+      "path": "physics/electricity-and-magnetism-2-potential-difference-series-and-parallel.json",
+      "title": "Electricity and Magnetism 2: Potential Difference, Series and Parallel",
+      "subject": "Physics",
+      "subjectSlug": "physics",
+      "description": "Potential difference, voltmeters and ratings, and how current and potential difference behave in series and parallel circuits.",
+      "author": "L.M.",
+      "tags": [
+        "circuits",
+        "electricity-and-magnetism",
+        "models",
+        "parallel",
+        "potential-difference",
+        "series",
+        "year-8"
+      ],
+      "cardCount": 26,
+      "questionCount": 9
+    },
+    {
+      "id": "physics/electricity-and-magnetism-3-resistance",
+      "path": "physics/electricity-and-magnetism-3-resistance.json",
+      "title": "Electricity and Magnetism 3: Resistance",
+      "subject": "Physics",
+      "subjectSlug": "physics",
+      "description": "What resistance is, ohms, the equations linking current, potential difference and resistance, and conductors and insulators.",
+      "author": "L.M.",
+      "tags": [
+        "electricity-and-magnetism",
+        "resistance",
+        "year-8"
+      ],
+      "cardCount": 17,
+      "questionCount": 7
+    },
+    {
+      "id": "physics/electricity-and-magnetism-4-magnets-and-electromagnets",
+      "path": "physics/electricity-and-magnetism-4-magnets-and-electromagnets.json",
+      "title": "Electricity and Magnetism 4: Magnets and Electromagnets",
+      "subject": "Physics",
+      "subjectSlug": "physics",
+      "description": "Magnetic poles, magnetic materials and fields, the Earth's magnetic field, making and strengthening electromagnets, and their uses including relays and motors.",
+      "author": "L.M.",
+      "tags": [
+        "earth",
+        "electricity-and-magnetism",
+        "electromagnets",
+        "fields",
+        "magnets",
+        "uses",
+        "year-8"
+      ],
+      "cardCount": 34,
+      "questionCount": 10
     },
     {
       "id": "spanish/describing-subjects-adjectives",
