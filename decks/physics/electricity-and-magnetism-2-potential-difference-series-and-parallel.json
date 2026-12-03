@@ -1,0 +1,214 @@
+{
+  "title": "Electricity and Magnetism 2: Potential Difference, Series and Parallel",
+  "subject": "Physics",
+  "description": "Potential difference, voltmeters and ratings, and how current and potential difference behave in series and parallel circuits.",
+  "author": "L.M.",
+  "tags": ["year-8", "electricity-and-magnetism", "potential-difference", "circuits"],
+  "cards": [
+    {
+      "front": "Potential difference (p.d.)",
+      "back": "The push from the cell or battery that makes charges move",
+      "hint": "Sometimes called voltage.",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "What two things does the potential difference across a cell tell you?",
+      "back": "The size of the push (force) on the charges, and how much energy they can transfer to components",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "What do you use to measure potential difference?",
+      "back": "A voltmeter",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "What is the unit of potential difference?",
+      "back": "Volts (V)",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "How do you connect a voltmeter to measure the p.d. across a component?",
+      "back": "Across it (either side of the component)",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "Rating (of a cell or battery)",
+      "back": "The potential difference across it",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "A bulb has a rating of 6 V. What does this mean?",
+      "back": "It is designed to work at a potential difference of 6 V, and no higher",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "Voltage",
+      "back": "Another word for potential difference",
+      "hint": "Scientists prefer 'potential difference'.",
+      "tags": ["potential-difference"]
+    },
+    {
+      "front": "In the 'lifting' model of a circuit, what does the battery do?",
+      "back": "Lifts the charges up; they 'fall' through the components",
+      "hint": "A voltmeter measures the size of the drop.",
+      "tags": ["models"]
+    },
+    {
+      "front": "In the rope model, what is the battery like?",
+      "back": "The person pulling the rope",
+      "tags": ["models"]
+    },
+    {
+      "front": "In the rope model, what would a bigger potential difference be like?",
+      "back": "The 'battery' person pulling harder",
+      "tags": ["models"]
+    },
+    {
+      "front": "Series circuit",
+      "back": "A circuit with only one loop",
+      "tags": ["series"]
+    },
+    {
+      "front": "Parallel circuit",
+      "back": "A circuit with more than one loop (branch)",
+      "hint": "Also called a branching circuit.",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "If one bulb breaks in a series circuit, what happens?",
+      "back": "All the bulbs go out",
+      "tags": ["series"]
+    },
+    {
+      "front": "If one bulb breaks in a parallel circuit, what happens?",
+      "back": "The other bulbs stay on",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "Why are parallel circuits useful?",
+      "back": "Each bulb works independently and can have its own switch; if one breaks, the others stay on",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "Current in a series circuit",
+      "back": "The same everywhere",
+      "tags": ["series"]
+    },
+    {
+      "front": "What happens to the current when you add components to a series circuit?",
+      "back": "It gets smaller",
+      "tags": ["series"]
+    },
+    {
+      "front": "Current in a parallel circuit",
+      "back": "The currents in all the branches add up to the total current",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "What happens when you add another branch to a parallel circuit?",
+      "back": "The current in the other branches stays the same, but the total current increases",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "Potential difference in a series circuit",
+      "back": "The p.d. across each component adds up to the p.d. across the battery",
+      "tags": ["series"]
+    },
+    {
+      "front": "Potential difference in a parallel circuit",
+      "back": "The p.d. across each component is the same as the p.d. across the battery",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "A 6 V battery is connected to two identical bulbs in series. What is the p.d. across each bulb?",
+      "back": "3 V",
+      "tags": ["series"]
+    },
+    {
+      "front": "A 6 V battery is connected to two bulbs in parallel. What is the p.d. across each bulb?",
+      "back": "6 V",
+      "tags": ["parallel"]
+    },
+    {
+      "front": "In the rope model, what is a series circuit like?",
+      "back": "One loop of rope moving at the same speed everywhere; more people holding it makes it move more slowly",
+      "tags": ["models"]
+    },
+    {
+      "front": "In the rope model, what is a parallel circuit like?",
+      "back": "More loops of rope, all driven by the same 'battery' person",
+      "tags": ["models"]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which meter measures potential difference?",
+      "options": ["Ammeter", "Voltmeter", "Compass", "Thermometer"],
+      "answerIndex": 1,
+      "explanation": "A voltmeter measures potential difference in volts (V). It is connected across a component."
+    },
+    {
+      "question": "What is the unit of potential difference?",
+      "options": ["Amps", "Ohms", "Volts", "Newtons"],
+      "answerIndex": 2,
+      "explanation": "Potential difference is measured in volts (V)."
+    },
+    {
+      "question": "What does the rating on a bulb tell you?",
+      "options": [
+        "How bright it is",
+        "The potential difference it is designed to work at",
+        "How long it will last",
+        "The current through it"
+      ],
+      "answerIndex": 1,
+      "explanation": "A bulb rated at 6 V is designed to work at a potential difference of 6 V, and no higher."
+    },
+    {
+      "question": "Which statement about a series circuit is true?",
+      "options": [
+        "It has more than one loop",
+        "The current is the same everywhere",
+        "If one bulb breaks, the rest stay on",
+        "The p.d. across each component equals the battery p.d."
+      ],
+      "answerIndex": 1,
+      "explanation": "A series circuit has only one loop, so the current is the same everywhere in it."
+    },
+    {
+      "question": "What happens to the total current when you add more branches to a parallel circuit?",
+      "options": ["It increases", "It decreases", "It stays the same", "It drops to zero"],
+      "answerIndex": 0,
+      "explanation": "The current in each branch stays the same, and the branch currents add up, so the total current increases."
+    },
+    {
+      "question": "What happens to the current when you add another bulb in series?",
+      "options": ["It gets bigger", "It stays the same", "It gets smaller", "It doubles"],
+      "answerIndex": 2,
+      "explanation": "Adding components to a series circuit makes the current smaller."
+    },
+    {
+      "question": "Two identical bulbs are in series with a 6 V battery. What is the p.d. across each bulb?",
+      "options": ["6 V", "12 V", "2 V", "3 V"],
+      "answerIndex": 3,
+      "explanation": "In series, the p.d. across the components adds up to the battery p.d.: 3 V + 3 V = 6 V."
+    },
+    {
+      "question": "Two bulbs are in parallel with a 6 V battery. What is the p.d. across each bulb?",
+      "options": ["3 V", "6 V", "12 V", "0 V"],
+      "answerIndex": 1,
+      "explanation": "In parallel, the p.d. across each component is the same as the p.d. across the battery."
+    },
+    {
+      "question": "Why are modern Christmas lights wired in parallel?",
+      "options": [
+        "So the current is the same everywhere",
+        "So if one bulb blows, the others stay on",
+        "So they use one loop of wire",
+        "So all the bulbs share the voltage"
+      ],
+      "answerIndex": 1,
+      "explanation": "In a parallel circuit each bulb is on its own branch, so the others stay on if one breaks."
+    }
+  ]
+}
