@@ -4,7 +4,7 @@
     {
       "name": "Biology",
       "slug": "biology",
-      "deckCount": 4
+      "deckCount": 10
     },
     {
       "name": "Chemistry",
@@ -28,6 +28,118 @@
     }
   ],
   "decks": [
+    {
+      "id": "biology/ecosystem-processes-1-photosynthesis-and-leaves",
+      "path": "biology/ecosystem-processes-1-photosynthesis-and-leaves.json",
+      "title": "Ecosystem Processes 1: Photosynthesis and Leaves",
+      "subject": "Biology",
+      "subjectSlug": "biology",
+      "description": "Producers and consumers, the photosynthesis word equation, chloroplasts, how water and gases get into a plant, and how leaves are adapted.",
+      "author": "L.M.",
+      "tags": [
+        "adaptations",
+        "ecosystem-processes",
+        "equations",
+        "leaves",
+        "photosynthesis",
+        "producers-consumers",
+        "transport",
+        "year-8"
+      ],
+      "cardCount": 33,
+      "questionCount": 9
+    },
+    {
+      "id": "biology/ecosystem-processes-2-plant-minerals",
+      "path": "biology/ecosystem-processes-2-plant-minerals.json",
+      "title": "Ecosystem Processes 2: Plant Minerals",
+      "subject": "Biology",
+      "subjectSlug": "biology",
+      "description": "The four minerals plants need, how they get into a plant, the signs of each mineral deficiency, and why farmers use fertilisers.",
+      "author": "L.M.",
+      "tags": [
+        "ecosystem-processes",
+        "fertilisers",
+        "minerals",
+        "year-8"
+      ],
+      "cardCount": 20,
+      "questionCount": 8
+    },
+    {
+      "id": "biology/ecosystem-processes-3-chemosynthesis",
+      "path": "biology/ecosystem-processes-3-chemosynthesis.json",
+      "title": "Ecosystem Processes 3: Chemosynthesis",
+      "subject": "Biology",
+      "subjectSlug": "biology",
+      "description": "What chemosynthesis is, which bacteria do it and where they live, tubeworms, and how it compares with photosynthesis.",
+      "author": "L.M.",
+      "tags": [
+        "chemosynthesis",
+        "ecosystem-processes",
+        "year-8"
+      ],
+      "cardCount": 17,
+      "questionCount": 6
+    },
+    {
+      "id": "biology/ecosystem-processes-4-respiration",
+      "path": "biology/ecosystem-processes-4-respiration.json",
+      "title": "Ecosystem Processes 4: Respiration",
+      "subject": "Biology",
+      "subjectSlug": "biology",
+      "description": "Aerobic respiration, how glucose and oxygen reach cells, anaerobic respiration, oxygen debt and fermentation.",
+      "author": "L.M.",
+      "tags": [
+        "aerobic",
+        "anaerobic",
+        "ecosystem-processes",
+        "equations",
+        "fermentation",
+        "respiration",
+        "transport",
+        "year-8"
+      ],
+      "cardCount": 28,
+      "questionCount": 9
+    },
+    {
+      "id": "biology/ecosystem-processes-5-food-chains-and-webs",
+      "path": "biology/ecosystem-processes-5-food-chains-and-webs.json",
+      "title": "Ecosystem Processes 5: Food Chains and Webs",
+      "subject": "Biology",
+      "subjectSlug": "biology",
+      "description": "Food chains and webs, producers, herbivores, carnivores, predators and prey, energy transfer, interdependence, populations and bioaccumulation.",
+      "author": "L.M.",
+      "tags": [
+        "bioaccumulation",
+        "ecosystem-processes",
+        "energy",
+        "food-chains",
+        "food-webs",
+        "interdependence",
+        "year-8"
+      ],
+      "cardCount": 23,
+      "questionCount": 8
+    },
+    {
+      "id": "biology/ecosystem-processes-6-ecosystems-and-niches",
+      "path": "biology/ecosystem-processes-6-ecosystems-and-niches.json",
+      "title": "Ecosystem Processes 6: Ecosystems and Niches",
+      "subject": "Biology",
+      "subjectSlug": "biology",
+      "description": "Ecosystems, communities, habitats, co-existing and niches, using an oak tree ecosystem as an example.",
+      "author": "L.M.",
+      "tags": [
+        "ecosystem-processes",
+        "ecosystems",
+        "niches",
+        "year-8"
+      ],
+      "cardCount": 15,
+      "questionCount": 6
+    },
     {
       "id": "biology/healthy-lifestyle-1-nutrients-and-food-tests",
       "path": "biology/healthy-lifestyle-1-nutrients-and-food-tests.json",
