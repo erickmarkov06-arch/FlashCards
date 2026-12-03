@@ -1,0 +1,279 @@
+{
+  "title": "Electricity and Magnetism 4: Magnets and Electromagnets",
+  "subject": "Physics",
+  "description": "Magnetic poles, magnetic materials and fields, the Earth's magnetic field, making and strengthening electromagnets, and their uses including relays and motors.",
+  "author": "L.M.",
+  "tags": ["year-8", "electricity-and-magnetism", "magnets", "electromagnets"],
+  "cards": [
+    {
+      "front": "What are the two poles of a magnet?",
+      "back": "North pole and south pole",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "North pole and north pole…",
+      "back": "Repel",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "South pole and south pole…",
+      "back": "Repel",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "North pole and south pole…",
+      "back": "Attract",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "Memory jogger for magnets",
+      "back": "Like poles repel, unlike poles attract",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "Magnetic material",
+      "back": "A material that is attracted to a magnet",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "Name four magnetic materials.",
+      "back": "Iron, steel, cobalt and nickel",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "Why is steel magnetic?",
+      "back": "It contains iron",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "Magnetic field",
+      "back": "The region around a magnet where a magnet or magnetic material feels a force",
+      "tags": ["fields"]
+    },
+    {
+      "front": "Give two ways to find the shape of a magnetic field.",
+      "back": "Plotting compasses and iron filings",
+      "tags": ["fields"]
+    },
+    {
+      "front": "Magnetic field lines",
+      "back": "Lines that show the pattern of a magnetic field, with arrows from the north pole to the south pole",
+      "tags": ["fields"]
+    },
+    {
+      "front": "What does it mean if magnetic field lines are closer together?",
+      "back": "The magnetic field is stronger there",
+      "tags": ["fields"]
+    },
+    {
+      "front": "Permanent magnet",
+      "back": "A magnet that has its own magnetic field",
+      "hint": "You can't turn it off.",
+      "tags": ["magnets"]
+    },
+    {
+      "front": "Why does a hanging magnet or compass needle point north–south?",
+      "back": "It lines up with the Earth's magnetic field",
+      "tags": ["earth"]
+    },
+    {
+      "front": "What does the Earth's magnetic field look like?",
+      "back": "As if there were a huge bar magnet inside the Earth",
+      "hint": "There isn't really one, and physicists aren't sure what produces the field.",
+      "tags": ["earth"]
+    },
+    {
+      "front": "What is the magnetic field around a wire carrying a current like?",
+      "back": "Circles around the wire",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "Electromagnet",
+      "back": "A coil of wire with a current flowing in it, usually wrapped around a magnetic core",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "What shape is the magnetic field around an electromagnet?",
+      "back": "The same as around a bar magnet",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "How do you turn an electromagnet on and off?",
+      "back": "Turn the current on and off",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "Core (of an electromagnet)",
+      "back": "A magnetic material in the centre of the coil that makes the electromagnet much stronger",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "What are most electromagnet cores made of?",
+      "back": "Iron",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "Magnetise",
+      "back": "To make a material magnetic",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "Why is iron used for cores instead of steel?",
+      "back": "Iron is easy to magnetise but loses its magnetism easily; steel keeps its magnetism, so you couldn't turn the electromagnet off",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "Name three things that affect the strength of an electromagnet.",
+      "back": "Number of turns on the coil, the current, and the type of core",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "How can you make an electromagnet stronger?",
+      "back": "More turns of wire, more current, or a magnetic core",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "Give two differences between electromagnets and permanent magnets.",
+      "back": "Electromagnets can be turned on and off, and can be made much stronger",
+      "tags": ["electromagnets"]
+    },
+    {
+      "front": "How do maglev trains work?",
+      "back": "Electromagnets on the track repel magnets on the train to lift it; guidance electromagnets push it forward",
+      "tags": ["uses"]
+    },
+    {
+      "front": "Why can maglev trains go so fast?",
+      "back": "There is no friction between the train and the track",
+      "tags": ["uses"]
+    },
+    {
+      "front": "Relay",
+      "back": "A switch that uses a small current in one circuit to turn on a bigger current in another circuit",
+      "hint": "Used to switch on X-ray machines safely.",
+      "tags": ["uses"]
+    },
+    {
+      "front": "How does a relay work?",
+      "back": "Closing the switch makes the coil an electromagnet; two iron pieces are magnetised, attract and close the second circuit",
+      "tags": ["uses"]
+    },
+    {
+      "front": "How is an electromagnet used in a scrap yard?",
+      "back": "To lift cars and sort metals: iron and steel are attracted, aluminium is not",
+      "tags": ["uses"]
+    },
+    {
+      "front": "How is an electromagnet used to start a car?",
+      "back": "An electromagnetic switch safely turns on the large current from the car battery",
+      "tags": ["uses"]
+    },
+    {
+      "front": "How does a simple electric motor work?",
+      "back": "A current in the coil makes it an electromagnet; forces between the coil and the permanent magnets make it spin",
+      "tags": ["uses"]
+    },
+    {
+      "front": "What are the main parts of a simple motor?",
+      "back": "Two magnets and a coil of wire",
+      "tags": ["uses"]
+    }
+  ],
+  "questions": [
+    {
+      "question": "What happens when the north pole of one magnet is brought near the south pole of another?",
+      "options": ["They repel", "They attract", "Nothing happens", "Both become electromagnets"],
+      "answerIndex": 1,
+      "explanation": "Like poles repel, unlike poles attract."
+    },
+    {
+      "question": "Which of these is NOT a magnetic material?",
+      "options": ["Iron", "Nickel", "Aluminium", "Cobalt"],
+      "answerIndex": 2,
+      "explanation": "Iron, steel, cobalt and nickel are magnetic. Aluminium is not, which is why electromagnets can sort it from iron and steel."
+    },
+    {
+      "question": "Which way do the arrows on magnetic field lines point?",
+      "options": [
+        "From south pole to north pole",
+        "From north pole to south pole",
+        "Towards both poles",
+        "Away from both poles"
+      ],
+      "answerIndex": 1,
+      "explanation": "Magnetic field lines go from the north pole to the south pole."
+    },
+    {
+      "question": "Where is a magnetic field strongest?",
+      "options": [
+        "Where the field lines are furthest apart",
+        "Where the field lines are closest together",
+        "Halfway between the poles",
+        "Far away from the magnet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Field lines closer together show a stronger magnetic field."
+    },
+    {
+      "question": "Why does a compass needle always point the same way?",
+      "options": [
+        "It is attracted to iron in the room",
+        "It lines up with the Earth's magnetic field",
+        "It is pulled by gravity",
+        "It is charged"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Earth behaves as if there is a huge bar magnet inside it, and the needle lines up with its field."
+    },
+    {
+      "question": "Which change would make an electromagnet WEAKER?",
+      "options": [
+        "Adding more turns to the coil",
+        "Increasing the current",
+        "Adding an iron core",
+        "Using fewer turns on the coil"
+      ],
+      "answerIndex": 3,
+      "explanation": "Strength depends on the number of turns, the current and the core. Fewer turns makes it weaker."
+    },
+    {
+      "question": "Why is iron, not steel, used for the core of an electromagnet?",
+      "options": [
+        "Steel is not magnetic",
+        "Iron loses its magnetism easily, so the electromagnet can be turned off",
+        "Iron is cheaper",
+        "Steel makes it too weak"
+      ],
+      "answerIndex": 1,
+      "explanation": "Steel keeps its magnetism, so an electromagnet with a steel core would stay magnetic when the current is turned off."
+    },
+    {
+      "question": "What is a relay?",
+      "options": [
+        "A type of permanent magnet",
+        "A switch that uses a small current to turn on a bigger current in another circuit",
+        "A meter for measuring current",
+        "A type of battery"
+      ],
+      "answerIndex": 1,
+      "explanation": "Relays are used to switch on dangerous circuits safely, such as X-ray machines."
+    },
+    {
+      "question": "What type of magnet is used to levitate a maglev train?",
+      "options": ["Permanent magnets only", "Electromagnets", "Compasses", "Iron filings"],
+      "answerIndex": 1,
+      "explanation": "Very powerful electromagnets on the track repel magnets on the train, lifting it up."
+    },
+    {
+      "question": "What makes the coil in a simple motor spin?",
+      "options": [
+        "Friction with the magnets",
+        "Forces between the coil (an electromagnet) and the permanent magnets",
+        "Static electricity",
+        "The weight of the coil"
+      ],
+      "answerIndex": 1,
+      "explanation": "A current in the coil makes it an electromagnet. The forces between it and the permanent magnets make it spin."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Electricity and Magnetism 3: Resistance",
+  "subject": "Physics",
+  "description": "What resistance is, ohms, the equations linking current, potential difference and resistance, and conductors and insulators.",
+  "author": "L.M.",
+  "tags": ["year-8", "electricity-and-magnetism", "resistance"],
+  "cards": [
+    {
+      "front": "Resistance",
+      "back": "How easy or difficult it is for charges to pass through a component"
+    },
+    {
+      "front": "What is the unit of resistance?",
+      "back": "Ohms (Ω)",
+      "hint": "Ω is a letter from the Greek alphabet."
+    },
+    {
+      "front": "What two things does the current in a circuit depend on?",
+      "back": "The push of the battery (potential difference) and the resistance"
+    },
+    {
+      "front": "Equation for current",
+      "back": "current (A) = potential difference (V) ÷ resistance (Ω)"
+    },
+    {
+      "front": "Equation for resistance",
+      "back": "resistance (Ω) = potential difference (V) ÷ current (A)"
+    },
+    {
+      "front": "A component has a high resistance. What is the current through it like?",
+      "back": "Small"
+    },
+    {
+      "front": "Why does the current decrease as you add more bulbs in series?",
+      "back": "Adding bulbs increases the resistance, so the current is less"
+    },
+    {
+      "front": "A bulb has 6 V across it and 0.2 A through it. What is its resistance?",
+      "back": "30 Ω",
+      "hint": "6 ÷ 0.2"
+    },
+    {
+      "front": "How can you find the resistance of a lamp in a circuit?",
+      "back": "Measure the current with an ammeter and the p.d. with a voltmeter, then divide p.d. by current"
+    },
+    {
+      "front": "Why does a wire get hot when a current flows?",
+      "back": "Moving electrons collide with the atoms of the wire and transfer energy"
+    },
+    {
+      "front": "In the marble model of resistance, what do the marbles and posts represent?",
+      "back": "Marbles: electrons. Posts: atoms of the wire"
+    },
+    {
+      "front": "Conductor",
+      "back": "A material with a very low resistance; it has lots of charges (electrons) free to move",
+      "hint": "Metals are good ones."
+    },
+    {
+      "front": "Insulator",
+      "back": "A material with a very high resistance; it has few charges free to move",
+      "hint": "Plastics are good ones."
+    },
+    {
+      "front": "Why are metals good conductors?",
+      "back": "They contain lots of electrons that can move"
+    },
+    {
+      "front": "What is the resistance of a 10 m piece of copper wire?",
+      "back": "About 0.2 Ω"
+    },
+    {
+      "front": "What is the resistance of a plastic object?",
+      "back": "Very high, over a thousand million million ohms"
+    },
+    {
+      "front": "Can air conduct electricity?",
+      "back": "It is usually an insulator, but it can conduct if the potential difference is big enough (e.g. a spark)"
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the unit of resistance?",
+      "options": ["Volts (V)", "Amps (A)", "Ohms (Ω)", "Watts (W)"],
+      "answerIndex": 2,
+      "explanation": "Resistance is measured in ohms, symbol Ω."
+    },
+    {
+      "question": "Which equation is correct?",
+      "options": [
+        "resistance = current ÷ potential difference",
+        "resistance = potential difference ÷ current",
+        "resistance = potential difference × current",
+        "current = resistance ÷ potential difference"
+      ],
+      "answerIndex": 1,
+      "explanation": "resistance (Ω) = potential difference (V) ÷ current (A)"
+    },
+    {
+      "question": "A bulb has a current of 0.2 A through it and a potential difference of 6 V across it. What is its resistance?",
+      "options": ["1.2 Ω", "3 Ω", "30 Ω", "0.03 Ω"],
+      "answerIndex": 2,
+      "explanation": "resistance = 6 V ÷ 0.2 A = 30 Ω"
+    },
+    {
+      "question": "A bulb has a current of 0.6 A through it and a potential difference of 12 V across it. What is its resistance?",
+      "options": ["7.2 Ω", "20 Ω", "0.05 Ω", "12.6 Ω"],
+      "answerIndex": 1,
+      "explanation": "resistance = 12 V ÷ 0.6 A = 20 Ω"
+    },
+    {
+      "question": "Why do metal wires get hot when a current flows?",
+      "options": [
+        "The battery heats them up",
+        "Electrons collide with atoms in the wire and transfer energy",
+        "Protons move through the wire",
+        "The wire stores charge"
+      ],
+      "answerIndex": 1,
+      "explanation": "Moving electrons collide with the atoms of the wire. They transfer energy and the wire gets hot."
+    },
+    {
+      "question": "Which of these describes an insulator?",
+      "options": [
+        "Very low resistance, lots of free electrons",
+        "Very high resistance, few charges free to move",
+        "Always conducts electricity",
+        "Has no atoms"
+      ],
+      "answerIndex": 1,
+      "explanation": "Insulators such as plastics have very few charges free to move, so their resistance is very high."
+    },
+    {
+      "question": "A component has a high resistance. What does this mean for the current through it?",
+      "options": ["It is large", "It is small", "It is zero", "It is the same as any other component"],
+      "answerIndex": 1,
+      "explanation": "A component with a high resistance has a small current through it."
+    }
+  ]
+}

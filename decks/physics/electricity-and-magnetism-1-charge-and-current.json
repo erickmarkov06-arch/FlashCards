@@ -1,0 +1,231 @@
+{
+  "title": "Electricity and Magnetism 1: Charge and Current",
+  "subject": "Physics",
+  "description": "Static electricity, positive and negative charge, atoms, lightning, electric fields, current, ammeters, cells and batteries.",
+  "author": "L.M.",
+  "tags": ["year-8", "electricity-and-magnetism", "static-electricity", "current"],
+  "cards": [
+    {
+      "front": "What are the two types of electric charge?",
+      "back": "Positive and negative",
+      "tags": ["charge"]
+    },
+    {
+      "front": "Positive and positive charges…",
+      "back": "Repel",
+      "tags": ["charge"]
+    },
+    {
+      "front": "Negative and negative charges…",
+      "back": "Repel",
+      "tags": ["charge"]
+    },
+    {
+      "front": "Positive and negative charges…",
+      "back": "Attract",
+      "tags": ["charge"]
+    },
+    {
+      "front": "Memory jogger for charges",
+      "back": "Like charges repel, unlike charges attract",
+      "tags": ["charge"]
+    },
+    {
+      "front": "Atom",
+      "back": "The tiny particle everything is made of",
+      "hint": "It contains protons, electrons and neutrons.",
+      "tags": ["atoms"]
+    },
+    {
+      "front": "Proton",
+      "back": "A particle in an atom with a positive charge",
+      "tags": ["atoms"]
+    },
+    {
+      "front": "Electron",
+      "back": "A particle in an atom with a negative charge",
+      "tags": ["atoms"]
+    },
+    {
+      "front": "Neutron",
+      "back": "A particle in an atom with no charge",
+      "tags": ["atoms"]
+    },
+    {
+      "front": "Why is an atom neutral overall?",
+      "back": "It has equal numbers of protons and electrons",
+      "tags": ["atoms"]
+    },
+    {
+      "front": "Neutral",
+      "back": "Having no overall charge",
+      "tags": ["atoms"]
+    },
+    {
+      "front": "How do objects become charged?",
+      "back": "By transferring electrons",
+      "tags": ["charge"]
+    },
+    {
+      "front": "You rub a balloon on your jumper. What charge does the balloon get, and why?",
+      "back": "Negative, because electrons move from the jumper to the balloon",
+      "tags": ["charge"]
+    },
+    {
+      "front": "After rubbing, what charge does the jumper have?",
+      "back": "Positive (it has lost electrons)",
+      "tags": ["charge"]
+    },
+    {
+      "front": "What causes lightning?",
+      "back": "Electrons jump between charged areas in a thundercloud, making a big current that heats the air",
+      "tags": ["static-electricity"]
+    },
+    {
+      "front": "Electric field",
+      "back": "The region around a charge where a charged object feels a force",
+      "hint": "Like a gravitational field around a mass.",
+      "tags": ["fields"]
+    },
+    {
+      "front": "Current",
+      "back": "The amount of charge flowing per second",
+      "tags": ["current"]
+    },
+    {
+      "front": "What do you use to measure current?",
+      "back": "An ammeter",
+      "tags": ["current"]
+    },
+    {
+      "front": "What is the unit of current?",
+      "back": "Amperes / amps (A)",
+      "tags": ["current"]
+    },
+    {
+      "front": "What does a switch do?",
+      "back": "Opens and closes a gap in the circuit",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "What is needed for a current to flow?",
+      "back": "A complete circuit (no gaps)",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "What does the cell or battery do in a circuit?",
+      "back": "Pushes the charges around the circuit",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "Where do the charges that move in a circuit come from?",
+      "back": "They are already in the wires; the battery doesn't make them",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "Which charged particles move in a metal wire?",
+      "back": "Electrons",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "Cell vs battery",
+      "back": "A cell is one; a battery is two or more cells joined together",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "Why must cells be connected the right way round?",
+      "back": "Otherwise they will not work",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "Why do we use circuit symbols?",
+      "back": "It is quicker and simpler than drawing a picture of each component",
+      "tags": ["circuits"]
+    },
+    {
+      "front": "In the rope model, what does the rope represent?",
+      "back": "The charges in the circuit",
+      "tags": ["models"]
+    },
+    {
+      "front": "In the rope model, what represents the current?",
+      "back": "The amount of rope moving past a point per second",
+      "tags": ["models"]
+    }
+  ],
+  "questions": [
+    {
+      "question": "What happens when two negative charges are brought close together?",
+      "options": ["They attract", "They repel", "Nothing happens", "They become positive"],
+      "answerIndex": 1,
+      "explanation": "Like charges repel, unlike charges attract."
+    },
+    {
+      "question": "What is the charge on a neutron?",
+      "options": ["Positive", "Negative", "No charge", "It depends on the atom"],
+      "answerIndex": 2,
+      "explanation": "Protons are positive, electrons are negative and neutrons have no charge."
+    },
+    {
+      "question": "A balloon is rubbed on a jumper and becomes negatively charged. What happened?",
+      "options": [
+        "Protons moved from the balloon to the jumper",
+        "Electrons moved from the jumper to the balloon",
+        "Electrons moved from the balloon to the jumper",
+        "Neutrons moved onto the balloon"
+      ],
+      "answerIndex": 1,
+      "explanation": "Objects become charged by transferring electrons. The balloon gained electrons, so it is negative; the jumper is left positive."
+    },
+    {
+      "question": "Why does a charged balloon stick to a jumper after rubbing?",
+      "options": [
+        "Both have the same charge",
+        "They have opposite charges, which attract",
+        "The balloon is magnetic",
+        "The jumper is neutral"
+      ],
+      "answerIndex": 1,
+      "explanation": "The balloon is negative and the jumper is positive. Unlike charges attract."
+    },
+    {
+      "question": "What is current?",
+      "options": [
+        "The push on the charges",
+        "How hard it is for charges to flow",
+        "The amount of charge flowing per second",
+        "The energy stored in a battery"
+      ],
+      "answerIndex": 2,
+      "explanation": "Current is the amount of charge flowing per second. It is measured in amps (A) with an ammeter."
+    },
+    {
+      "question": "Which meter measures current?",
+      "options": ["Voltmeter", "Ammeter", "Ohmmeter", "Compass"],
+      "answerIndex": 1,
+      "explanation": "An ammeter measures current in amps."
+    },
+    {
+      "question": "What is an electric field?",
+      "options": [
+        "A region where a charged object feels a force",
+        "A region where a magnet feels a force",
+        "A wire carrying a current",
+        "A type of battery"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is an electric field around a charge, just as there is a gravitational field around a mass."
+    },
+    {
+      "question": "Where do the charges that flow in a circuit come from?",
+      "options": [
+        "The battery makes them",
+        "The switch makes them",
+        "They are already in the wires",
+        "They come from the bulb"
+      ],
+      "answerIndex": 2,
+      "explanation": "The battery pushes charges that are already in the wires. In a metal these are electrons."
+    }
+  ]
+}
