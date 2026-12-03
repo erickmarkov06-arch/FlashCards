@@ -1,0 +1,138 @@
+{
+  "title": "Ecosystem Processes 3: Chemosynthesis",
+  "subject": "Biology",
+  "description": "What chemosynthesis is, which bacteria do it and where they live, tubeworms, and how it compares with photosynthesis.",
+  "author": "L.M.",
+  "tags": ["year-8", "ecosystem-processes", "chemosynthesis"],
+  "cards": [
+    {
+      "front": "Chemosynthesis",
+      "back": "When bacteria use chemical reactions to make glucose",
+      "hint": "Energy comes from chemicals, not light."
+    },
+    {
+      "front": "What is the energy source for chemosynthesis?",
+      "back": "Chemicals (chemical reactions)"
+    },
+    {
+      "front": "Which gas is often used as a reactant in chemosynthesis?",
+      "back": "Carbon dioxide"
+    },
+    {
+      "front": "What is the product of chemosynthesis?",
+      "back": "Glucose"
+    },
+    {
+      "front": "Why is there no general word equation for chemosynthesis?",
+      "back": "The reaction depends on which chemicals are involved"
+    },
+    {
+      "front": "Where do chemosynthetic bacteria live?",
+      "back": "In places without light"
+    },
+    {
+      "front": "Name two types of bacteria that perform chemosynthesis.",
+      "back": "Sulfur bacteria and nitrogen bacteria"
+    },
+    {
+      "front": "Where are sulfur bacteria found?",
+      "back": "At the bottom of the sea near volcanic (deep sea) vents"
+    },
+    {
+      "front": "What do sulfur bacteria turn hydrogen sulfide into?",
+      "back": "Sulfur",
+      "hint": "This produces organic molecules they use as nutrients."
+    },
+    {
+      "front": "What chemical pours out of deep sea vents?",
+      "back": "Hydrogen sulfide"
+    },
+    {
+      "front": "Where do nitrogen bacteria live?",
+      "back": "In the soil and in the roots of some plants"
+    },
+    {
+      "front": "What do nitrogen bacteria use for chemosynthesis?",
+      "back": "Nitrogen compounds"
+    },
+    {
+      "front": "How do tubeworms get food without a stomach?",
+      "back": "Chemosynthetic bacteria live inside them and make food; the tubeworms feed off it"
+    },
+    {
+      "front": "Symbiotic (mutualistic) relationship",
+      "back": "A relationship where each organism benefits the other",
+      "hint": "Tubeworms and the bacteria inside them."
+    },
+    {
+      "front": "Photosynthesis vs chemosynthesis: energy source",
+      "back": "Photosynthesis uses light; chemosynthesis uses chemicals"
+    },
+    {
+      "front": "Photosynthesis vs chemosynthesis: water and carbon dioxide",
+      "back": "Photosynthesis always needs both; chemosynthesis does not always need water and usually needs carbon dioxide"
+    },
+    {
+      "front": "What do photosynthesis and chemosynthesis have in common?",
+      "back": "Both need energy and both produce glucose"
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is chemosynthesis?",
+      "options": [
+        "Plants using light to make glucose",
+        "Bacteria using chemical reactions to make glucose",
+        "Breaking down glucose to release energy",
+        "Yeast turning glucose into ethanol"
+      ],
+      "answerIndex": 1,
+      "explanation": "Some bacteria use chemical reactions, not light, as their energy source to make glucose."
+    },
+    {
+      "question": "Which gas is often used as a reactant in chemosynthesis?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+      "answerIndex": 2,
+      "explanation": "Chemosynthesis often uses carbon dioxide as a reactant, like photosynthesis does."
+    },
+    {
+      "question": "Where are sulfur bacteria found?",
+      "options": [
+        "In plant leaves",
+        "Near volcanic vents at the bottom of the sea",
+        "In the human gut",
+        "On the surface of ponds"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hydrogen sulfide pours out of the vents, and sulfur bacteria use it for chemosynthesis."
+    },
+    {
+      "question": "Why can't sulfur bacteria at deep sea vents use photosynthesis?",
+      "options": [
+        "There is no carbon dioxide",
+        "There is no water",
+        "There is no light",
+        "They have no glucose"
+      ],
+      "answerIndex": 2,
+      "explanation": "Chemosynthetic bacteria live in places without light, so they use energy from chemicals instead."
+    },
+    {
+      "question": "Tubeworms and the bacteria living inside them both benefit. What is this relationship called?",
+      "options": ["Predator and prey", "Competition", "Bioaccumulation", "Symbiotic (mutualistic)"],
+      "answerIndex": 3,
+      "explanation": "In a symbiotic or mutualistic relationship, each organism benefits the other."
+    },
+    {
+      "question": "Which statement is true for BOTH photosynthesis and chemosynthesis?",
+      "options": [
+        "They use light as the energy source",
+        "They produce glucose",
+        "They always need water",
+        "They happen in chloroplasts"
+      ],
+      "answerIndex": 1,
+      "explanation": "Both need energy and both produce glucose, but they get the energy from different sources."
+    }
+  ]
+}

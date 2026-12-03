@@ -1,0 +1,240 @@
+{
+  "title": "Ecosystem Processes 4: Respiration",
+  "subject": "Biology",
+  "description": "Aerobic respiration, how glucose and oxygen reach cells, anaerobic respiration, oxygen debt and fermentation.",
+  "author": "L.M.",
+  "tags": ["year-8", "ecosystem-processes", "respiration", "fermentation"],
+  "cards": [
+    {
+      "front": "Aerobic respiration",
+      "back": "A chemical reaction where glucose reacts with oxygen to release energy, carbon dioxide and water",
+      "tags": ["aerobic"]
+    },
+    {
+      "front": "Word equation for aerobic respiration",
+      "back": "glucose + oxygen → carbon dioxide + water (+ energy)",
+      "tags": ["aerobic", "equations"]
+    },
+    {
+      "front": "What are the waste products of aerobic respiration?",
+      "back": "Carbon dioxide and water",
+      "tags": ["aerobic"]
+    },
+    {
+      "front": "Where in a cell does respiration happen?",
+      "back": "Mitochondria",
+      "tags": ["aerobic"]
+    },
+    {
+      "front": "Why do muscle cells contain lots of mitochondria?",
+      "back": "They carry out lots of respiration",
+      "tags": ["aerobic"]
+    },
+    {
+      "front": "What does the body need energy for?",
+      "back": "To move, to grow and to keep warm",
+      "hint": "Even when you're asleep!",
+      "tags": ["aerobic"]
+    },
+    {
+      "front": "How does glucose get into the blood?",
+      "back": "It is absorbed through the wall of the small intestine into the bloodstream",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Plasma",
+      "back": "The liquid part of blood",
+      "hint": "It carries dissolved glucose and carbon dioxide.",
+      "tags": ["transport"]
+    },
+    {
+      "front": "How does glucose get from the blood into cells?",
+      "back": "It dissolves in the plasma and diffuses into the cells",
+      "tags": ["transport"]
+    },
+    {
+      "front": "How does oxygen get into the blood?",
+      "back": "It fills the alveoli in the lungs and diffuses into the bloodstream",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Haemoglobin",
+      "back": "The substance in red blood cells that carries oxygen around the body",
+      "hint": "It makes red blood cells red.",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Which part of the blood carries oxygen?",
+      "back": "Red blood cells (haemoglobin)",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Which part of the blood carries carbon dioxide?",
+      "back": "Plasma",
+      "tags": ["transport"]
+    },
+    {
+      "front": "How does carbon dioxide leave the body?",
+      "back": "It diffuses from cells into the plasma, goes to the lungs, diffuses into the air sacs and is breathed out",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Anaerobic respiration",
+      "back": "Respiration without oxygen; glucose is turned into lactic acid and energy is released",
+      "tags": ["anaerobic"]
+    },
+    {
+      "front": "Word equation for anaerobic respiration (in animals)",
+      "back": "glucose → lactic acid (+ energy)",
+      "tags": ["anaerobic", "equations"]
+    },
+    {
+      "front": "When does the body use anaerobic respiration?",
+      "back": "When there isn't enough oxygen for aerobic respiration, e.g. during strenuous exercise",
+      "tags": ["anaerobic"]
+    },
+    {
+      "front": "Give two reasons the body normally respires aerobically.",
+      "back": "It transfers more energy per glucose; anaerobic makes lactic acid, which causes cramps",
+      "tags": ["anaerobic"]
+    },
+    {
+      "front": "What can lactic acid cause?",
+      "back": "Painful muscle cramps",
+      "tags": ["anaerobic"]
+    },
+    {
+      "front": "Oxygen debt",
+      "back": "The extra oxygen needed after anaerobic respiration to break down lactic acid",
+      "hint": "Why you keep breathing heavily after exercise.",
+      "tags": ["anaerobic"]
+    },
+    {
+      "front": "Give an example of plants respiring anaerobically.",
+      "back": "Roots of plants in waterlogged soils",
+      "tags": ["anaerobic"]
+    },
+    {
+      "front": "Fermentation",
+      "back": "Anaerobic respiration in microorganisms that turns glucose into ethanol and carbon dioxide",
+      "tags": ["fermentation"]
+    },
+    {
+      "front": "Word equation for fermentation",
+      "back": "glucose → ethanol + carbon dioxide (+ energy)",
+      "tags": ["fermentation", "equations"]
+    },
+    {
+      "front": "Which microorganism is used in fermentation to make food and drink?",
+      "back": "Yeast",
+      "hint": "It is a type of fungus.",
+      "tags": ["fermentation"]
+    },
+    {
+      "front": "Name three products made using fermentation.",
+      "back": "Bread, beer and wine",
+      "tags": ["fermentation"]
+    },
+    {
+      "front": "Why does bread dough rise?",
+      "back": "Yeast makes carbon dioxide gas, which gets trapped in the dough",
+      "tags": ["fermentation"]
+    },
+    {
+      "front": "What happens to the ethanol when bread is baked?",
+      "back": "It evaporates",
+      "tags": ["fermentation"]
+    },
+    {
+      "front": "What is fermented to make beer, and to make wine?",
+      "back": "Beer: barley grains. Wine: grapes",
+      "tags": ["fermentation"]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which is the word equation for aerobic respiration?",
+      "options": [
+        "carbon dioxide + water → glucose + oxygen",
+        "glucose → lactic acid (+ energy)",
+        "glucose + oxygen → carbon dioxide + water (+ energy)",
+        "glucose → ethanol + carbon dioxide (+ energy)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aerobic respiration uses oxygen. Its products are carbon dioxide and water, and energy is released."
+    },
+    {
+      "question": "Where in a cell does respiration happen?",
+      "options": ["Mitochondria", "Chloroplasts", "Nucleus", "Cell wall"],
+      "answerIndex": 0,
+      "explanation": "Respiration happens in the mitochondria. Muscle cells have lots of them."
+    },
+    {
+      "question": "Which part of the blood carries oxygen around the body?",
+      "options": ["Plasma", "Red blood cells (haemoglobin)", "White blood cells", "Platelets"],
+      "answerIndex": 1,
+      "explanation": "Oxygen joins to haemoglobin in red blood cells."
+    },
+    {
+      "question": "Which part of the blood transports carbon dioxide to the lungs?",
+      "options": ["Haemoglobin", "Red blood cells", "Alveoli", "Plasma"],
+      "answerIndex": 3,
+      "explanation": "Carbon dioxide diffuses out of cells into the plasma, which carries it to the lungs."
+    },
+    {
+      "question": "Which is the word equation for anaerobic respiration in animals?",
+      "options": [
+        "glucose → lactic acid (+ energy)",
+        "glucose → ethanol + carbon dioxide (+ energy)",
+        "glucose + oxygen → lactic acid",
+        "lactic acid + oxygen → glucose"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anaerobic respiration in animals makes lactic acid and needs no oxygen."
+    },
+    {
+      "question": "What is the oxygen debt?",
+      "options": [
+        "The oxygen used in aerobic respiration",
+        "The oxygen made in photosynthesis",
+        "The extra oxygen needed after exercise to break down lactic acid",
+        "The oxygen carried by plasma"
+      ],
+      "answerIndex": 2,
+      "explanation": "After exercise you keep breathing heavily. The extra oxygen breaks down the lactic acid."
+    },
+    {
+      "question": "Why does the body normally respire aerobically?",
+      "options": [
+        "Aerobic respiration makes lactic acid",
+        "Aerobic respiration transfers more energy per glucose molecule",
+        "Aerobic respiration doesn't need glucose",
+        "Anaerobic respiration needs more oxygen"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aerobic respiration transfers more energy, and anaerobic respiration makes lactic acid, which can cause cramps."
+    },
+    {
+      "question": "What are the products of fermentation?",
+      "options": [
+        "Lactic acid and energy",
+        "Carbon dioxide and water",
+        "Glucose and oxygen",
+        "Ethanol and carbon dioxide"
+      ],
+      "answerIndex": 3,
+      "explanation": "glucose → ethanol + carbon dioxide (+ energy)"
+    },
+    {
+      "question": "What makes bread dough rise?",
+      "options": [
+        "Ethanol made by yeast",
+        "Carbon dioxide made by yeast",
+        "Oxygen made by yeast",
+        "Lactic acid made by yeast"
+      ],
+      "answerIndex": 1,
+      "explanation": "Yeast ferments carbohydrates in the flour. The carbon dioxide gas is trapped in the dough and makes it rise."
+    }
+  ]
+}

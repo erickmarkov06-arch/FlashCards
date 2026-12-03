@@ -1,0 +1,256 @@
+{
+  "title": "Ecosystem Processes 1: Photosynthesis and Leaves",
+  "subject": "Biology",
+  "description": "Producers and consumers, the photosynthesis word equation, chloroplasts, how water and gases get into a plant, and how leaves are adapted.",
+  "author": "L.M.",
+  "tags": ["year-8", "ecosystem-processes", "photosynthesis", "leaves"],
+  "cards": [
+    {
+      "front": "Producer",
+      "back": "An organism that makes its own food using photosynthesis (e.g. plants and algae)",
+      "tags": ["producers-consumers"]
+    },
+    {
+      "front": "Consumer",
+      "back": "An organism that eats other organisms as food",
+      "hint": "Animals are this.",
+      "tags": ["producers-consumers"]
+    },
+    {
+      "front": "Algae",
+      "back": "Green organisms that make their own food by photosynthesis and live underwater",
+      "tags": ["producers-consumers"]
+    },
+    {
+      "front": "Give three ways algae are different from plants.",
+      "back": "They can be unicellular or multicellular; they live underwater; they have no leaves, stems or roots",
+      "tags": ["producers-consumers"]
+    },
+    {
+      "front": "What happens to food when a consumer digests it?",
+      "back": "It is broken down, releasing nutrients that the body uses",
+      "tags": ["producers-consumers"]
+    },
+    {
+      "front": "Photosynthesis",
+      "back": "The process plants use to make their own food (glucose) from carbon dioxide and water, using light",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "Word equation for photosynthesis",
+      "back": "carbon dioxide + water → glucose + oxygen",
+      "hint": "Light is written above the arrow.",
+      "tags": ["photosynthesis", "equations"]
+    },
+    {
+      "front": "What are the reactants of photosynthesis?",
+      "back": "Carbon dioxide and water",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "What are the products of photosynthesis?",
+      "back": "Glucose and oxygen",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "What does a plant do with the oxygen made in photosynthesis?",
+      "back": "It is a waste product and is released into the atmosphere",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "What type of substance is glucose?",
+      "back": "A carbohydrate",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "Where in a plant cell does photosynthesis happen?",
+      "back": "Chloroplasts",
+      "hint": "Mainly in the leaf cells; a small amount happens in the stem.",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "Chlorophyll",
+      "back": "The green pigment in chloroplasts that absorbs light for photosynthesis",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "Why are leaves and stems green?",
+      "back": "They contain chlorophyll",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "Where does the energy for photosynthesis come from?",
+      "back": "Light from the Sun",
+      "tags": ["photosynthesis"]
+    },
+    {
+      "front": "How does water get into a plant?",
+      "back": "It diffuses into the root hair cells",
+      "tags": ["transport"]
+    },
+    {
+      "front": "What carries water around a plant?",
+      "back": "Xylem tubes",
+      "tags": ["transport"]
+    },
+    {
+      "front": "What carries glucose around a plant?",
+      "back": "Phloem tubes",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Why is more water drawn up through a plant?",
+      "back": "Water evaporates from the leaves",
+      "hint": "A bit like sucking on a straw.",
+      "tags": ["transport"]
+    },
+    {
+      "front": "Stomata",
+      "back": "Tiny holes on the bottom of the leaf that let gases diffuse in and out",
+      "hint": "One of them is called a stoma.",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Which gas diffuses into the leaf through the stomata?",
+      "back": "Carbon dioxide",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Which gas made in photosynthesis diffuses out through the stomata?",
+      "back": "Oxygen",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Guard cells",
+      "back": "Cells that open and close the stomata",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "When are the stomata open and closed?",
+      "back": "Open during the day, closed at night",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Leaf adaptation: green",
+      "back": "Contains lots of chlorophyll, which absorbs sunlight",
+      "tags": ["leaves", "adaptations"]
+    },
+    {
+      "front": "Leaf adaptation: thin",
+      "back": "Lets gases diffuse in and out of the leaf easily",
+      "tags": ["leaves", "adaptations"]
+    },
+    {
+      "front": "Leaf adaptation: large surface area",
+      "back": "To absorb as much light as possible",
+      "tags": ["leaves", "adaptations"]
+    },
+    {
+      "front": "Leaf adaptation: veins",
+      "back": "Contain xylem (transports water) and phloem (transports glucose)",
+      "tags": ["leaves", "adaptations"]
+    },
+    {
+      "front": "Waxy layer",
+      "back": "Covers the top of the leaf to reduce water loss by evaporation",
+      "hint": "The Sun heats the top of the leaf most.",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Palisade layer",
+      "back": "Cells packed with chloroplasts, where most photosynthesis happens",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Spongy layer",
+      "back": "Has air spaces that let carbon dioxide diffuse throughout the leaf",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Which part of the leaf has the most chloroplasts, and why?",
+      "back": "The top, because most sunlight hits the top of the leaf",
+      "tags": ["leaves"]
+    },
+    {
+      "front": "Why is the underneath of a leaf lighter than the top?",
+      "back": "Its cells have fewer chloroplasts, so less chlorophyll",
+      "tags": ["leaves"]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which is the correct word equation for photosynthesis?",
+      "options": [
+        "glucose + oxygen → carbon dioxide + water",
+        "carbon dioxide + water → glucose + oxygen",
+        "carbon dioxide + oxygen → glucose + water",
+        "glucose → lactic acid"
+      ],
+      "answerIndex": 1,
+      "explanation": "Carbon dioxide and water are the reactants; glucose and oxygen are the products. Light provides the energy."
+    },
+    {
+      "question": "In which part of the cell does photosynthesis take place?",
+      "options": ["Nucleus", "Mitochondria", "Cell membrane", "Chloroplasts"],
+      "answerIndex": 3,
+      "explanation": "Chloroplasts contain chlorophyll, which absorbs the light needed for photosynthesis."
+    },
+    {
+      "question": "What is the job of the stomata?",
+      "options": [
+        "To let gases diffuse into and out of the leaf",
+        "To transport water to the leaf cells",
+        "To absorb light",
+        "To reduce water loss from the top of the leaf"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stomata are tiny holes on the bottom of the leaf. Carbon dioxide diffuses in and oxygen diffuses out."
+    },
+    {
+      "question": "Which cells open and close the stomata?",
+      "options": ["Root hair cells", "Palisade cells", "Guard cells", "Red blood cells"],
+      "answerIndex": 2,
+      "explanation": "Guard cells open the stomata during the day and close them at night."
+    },
+    {
+      "question": "Where does most photosynthesis in a leaf happen?",
+      "options": ["Spongy layer", "Waxy layer", "Veins", "Palisade layer"],
+      "answerIndex": 3,
+      "explanation": "Palisade cells are packed with chloroplasts."
+    },
+    {
+      "question": "Why is the top of a leaf covered in a waxy layer?",
+      "options": [
+        "To absorb more light",
+        "To reduce water lost by evaporation",
+        "To let carbon dioxide in",
+        "To make the leaf green"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Sun heats the top of the leaf, so more water would try to escape from there."
+    },
+    {
+      "question": "What do xylem tubes transport?",
+      "options": ["Glucose", "Oxygen", "Water", "Chlorophyll"],
+      "answerIndex": 2,
+      "explanation": "Xylem carries water up from the roots; phloem carries glucose."
+    },
+    {
+      "question": "Why do leaves have a large surface area?",
+      "options": [
+        "To absorb as much light as possible",
+        "To store more water",
+        "To hold more stomata on top",
+        "To stop gases escaping"
+      ],
+      "answerIndex": 0,
+      "explanation": "More surface area means more light can be absorbed for photosynthesis."
+    },
+    {
+      "question": "Which of these is a consumer?",
+      "options": ["Algae", "An oak tree", "Grass", "A giraffe"],
+      "answerIndex": 3,
+      "explanation": "Animals are consumers because they eat other organisms. Plants and algae are producers."
+    }
+  ]
+}
