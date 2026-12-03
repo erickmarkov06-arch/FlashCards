@@ -1,0 +1,138 @@
+{
+  "title": "Ecosystem Processes 6: Ecosystems and Niches",
+  "subject": "Biology",
+  "description": "Ecosystems, communities, habitats, co-existing and niches, using an oak tree ecosystem as an example.",
+  "author": "L.M.",
+  "tags": ["year-8", "ecosystem-processes", "ecosystems", "niches"],
+  "cards": [
+    {
+      "front": "Ecosystem",
+      "back": "All the plants and animals in a particular location, and the area in which they live"
+    },
+    {
+      "front": "Community",
+      "back": "All the different organisms in an ecosystem"
+    },
+    {
+      "front": "Habitat",
+      "back": "The area in which an organism lives"
+    },
+    {
+      "front": "Co-exist",
+      "back": "To live in the same habitat at the same time"
+    },
+    {
+      "front": "Niche",
+      "back": "A particular place or role that an organism has in an ecosystem",
+      "hint": "Where it lives in the habitat, or what it eats."
+    },
+    {
+      "front": "Pond ecosystem: what is the habitat?",
+      "back": "The pond"
+    },
+    {
+      "front": "Pond ecosystem: what is the community?",
+      "back": "Water plants, microorganisms, insects, fish and fish-eating birds"
+    },
+    {
+      "front": "Why can many organisms co-exist in one habitat?",
+      "back": "They each have a different niche, which reduces competition for resources"
+    },
+    {
+      "front": "Oak tree: what lives in the roots and leaf litter?",
+      "back": "Microorganisms (bacteria), woodlice, earthworms and fungi"
+    },
+    {
+      "front": "Oak tree: what do the organisms in the leaf litter do?",
+      "back": "Break down old leaves, releasing nutrients that the tree absorbs for new growth"
+    },
+    {
+      "front": "Oak tree: what lives on the trunk?",
+      "back": "Insects and larvae (caterpillars)"
+    },
+    {
+      "front": "Oak tree: what lives in the leaf canopy?",
+      "back": "Bees, wasps, moths, squirrels, sparrows and hawks"
+    },
+    {
+      "front": "Why don't sparrows and squirrels compete for food in the tree canopy?",
+      "back": "Squirrels eat acorns; sparrows eat moth larvae and caterpillars"
+    },
+    {
+      "front": "What do sparrowhawks feed on in the oak tree ecosystem?",
+      "back": "Sparrows"
+    },
+    {
+      "front": "Why do bees visit the oak tree canopy?",
+      "back": "To gather pollen and nectar when the tree is in blossom"
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is an ecosystem?",
+      "options": [
+        "The area where an organism lives",
+        "All the organisms in a location and the area they live in",
+        "The role an organism has",
+        "A diagram of linked food chains"
+      ],
+      "answerIndex": 1,
+      "explanation": "An ecosystem includes both the living organisms and the place where they live."
+    },
+    {
+      "question": "What is a habitat?",
+      "options": [
+        "The area in which an organism lives",
+        "All the organisms in an ecosystem",
+        "An organism's role in an ecosystem",
+        "The number of organisms of one type in an area"
+      ],
+      "answerIndex": 0,
+      "explanation": "In a pond ecosystem, the habitat is the pond."
+    },
+    {
+      "question": "What is a community?",
+      "options": [
+        "The place where organisms live",
+        "The number of one type of organism",
+        "All the different organisms in an ecosystem",
+        "Organisms that depend on each other"
+      ],
+      "answerIndex": 2,
+      "explanation": "In a pond, the community is the water plants, microorganisms, insects, fish and fish-eating birds."
+    },
+    {
+      "question": "What is a niche?",
+      "options": [
+        "The number of plants in a habitat",
+        "A particular place or role an organism has in an ecosystem",
+        "A type of food chain",
+        "A place without light"
+      ],
+      "answerIndex": 1,
+      "explanation": "An organism's niche can be the part of the habitat it lives in or its particular food source."
+    },
+    {
+      "question": "Squirrels and sparrows both live in the oak tree canopy. Why don't they compete for food?",
+      "options": [
+        "They both eat acorns",
+        "Squirrels eat sparrows",
+        "Squirrels eat acorns and sparrows eat moth larvae and caterpillars",
+        "They live in different trees"
+      ],
+      "answerIndex": 2,
+      "explanation": "They have similar but slightly different niches, so they can co-exist."
+    },
+    {
+      "question": "What do woodlice and earthworms do at the base of an oak tree?",
+      "options": [
+        "Eat the acorns",
+        "Pollinate the flowers",
+        "Break down old leaves, releasing nutrients for the tree",
+        "Make glucose by chemosynthesis"
+      ],
+      "answerIndex": 2,
+      "explanation": "Breaking down leaf litter releases nutrients that the tree absorbs and uses for new growth."
+    }
+  ]
+}

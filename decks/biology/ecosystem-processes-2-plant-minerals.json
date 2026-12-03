@@ -1,0 +1,150 @@
+{
+  "title": "Ecosystem Processes 2: Plant Minerals",
+  "subject": "Biology",
+  "description": "The four minerals plants need, how they get into a plant, the signs of each mineral deficiency, and why farmers use fertilisers.",
+  "author": "L.M.",
+  "tags": ["year-8", "ecosystem-processes", "minerals", "fertilisers"],
+  "cards": [
+    {
+      "front": "Name the four minerals plants need for healthy growth.",
+      "back": "Nitrates, phosphates, potassium and magnesium"
+    },
+    {
+      "front": "Nitrates",
+      "back": "Minerals containing nitrogen, needed for healthy growth"
+    },
+    {
+      "front": "Phosphates",
+      "back": "Minerals containing phosphorus, needed for healthy roots"
+    },
+    {
+      "front": "Potassium",
+      "back": "A mineral needed for healthy leaves and flowers"
+    },
+    {
+      "front": "Magnesium",
+      "back": "A mineral needed for making chlorophyll"
+    },
+    {
+      "front": "Where do plants get minerals from?",
+      "back": "The soil (dissolved in soil water)"
+    },
+    {
+      "front": "How do minerals get into a plant?",
+      "back": "They are absorbed into the root hair cells"
+    },
+    {
+      "front": "How are minerals carried around a plant?",
+      "back": "In the xylem tubes"
+    },
+    {
+      "front": "Mineral deficiency",
+      "back": "When a plant does not get enough of a mineral, so its growth is poor"
+    },
+    {
+      "front": "Signs of nitrate deficiency",
+      "back": "Poor growth and older leaves turn yellow"
+    },
+    {
+      "front": "Signs of magnesium deficiency",
+      "back": "Leaves turn yellow"
+    },
+    {
+      "front": "Signs of phosphorus deficiency",
+      "back": "Poor root growth and younger leaves look purple"
+    },
+    {
+      "front": "Signs of potassium deficiency",
+      "back": "Yellow leaves with dead patches"
+    },
+    {
+      "front": "Why does a lack of magnesium make leaves yellow?",
+      "back": "Chlorophyll contains magnesium, so the plant can't make enough chlorophyll"
+    },
+    {
+      "front": "Why do plants need nitrates?",
+      "back": "To make amino acids, which join to form proteins for cell growth",
+      "hint": "Proteins are needed to grow leaves and shoots."
+    },
+    {
+      "front": "What do amino acids join together to form?",
+      "back": "Proteins"
+    },
+    {
+      "front": "Fertiliser",
+      "back": "A chemical containing minerals, normally added to soil"
+    },
+    {
+      "front": "Why do farmers add fertilisers to the soil?",
+      "back": "To replace minerals removed when crops are harvested, so future crops don't have a deficiency"
+    },
+    {
+      "front": "How are minerals normally returned to the soil?",
+      "back": "When the plant dies or its leaves are shed"
+    },
+    {
+      "front": "NPK fertiliser",
+      "back": "A common fertiliser containing nitrogen (N), phosphorus (P) and potassium (K)"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which mineral do plants need to make chlorophyll?",
+      "options": ["Nitrates", "Magnesium", "Phosphates", "Potassium"],
+      "answerIndex": 1,
+      "explanation": "The chlorophyll molecule contains magnesium."
+    },
+    {
+      "question": "Phosphates are needed for…",
+      "options": ["healthy leaves and flowers", "making chlorophyll", "healthy roots", "making glucose"],
+      "answerIndex": 2,
+      "explanation": "Phosphates contain phosphorus and are needed for healthy roots."
+    },
+    {
+      "question": "A plant has poor growth and its older leaves are yellow. Which mineral is it most likely missing?",
+      "options": ["Nitrates", "Potassium", "Phosphates", "Magnesium"],
+      "answerIndex": 0,
+      "explanation": "Nitrate deficiency causes poor growth and yellowing of older leaves."
+    },
+    {
+      "question": "A plant has poor root growth and purple younger leaves. Which mineral is missing?",
+      "options": ["Magnesium", "Nitrates", "Potassium", "Phosphorus"],
+      "answerIndex": 3,
+      "explanation": "Phosphorus deficiency gives poor root growth and purple younger leaves."
+    },
+    {
+      "question": "Yellow leaves with dead patches are a sign of a lack of…",
+      "options": ["magnesium", "potassium", "nitrates", "phosphates"],
+      "answerIndex": 1,
+      "explanation": "Potassium deficiency gives yellow leaves with dead patches."
+    },
+    {
+      "question": "What are nitrates used to make in a plant?",
+      "options": ["Chlorophyll", "Glucose", "Amino acids", "Oxygen"],
+      "answerIndex": 2,
+      "explanation": "Nitrates are used to make amino acids, which join together to make proteins for growth."
+    },
+    {
+      "question": "What does NPK fertiliser contain?",
+      "options": [
+        "Nitrogen, phosphorus and potassium",
+        "Nitrogen, potassium and magnesium",
+        "Nitrates, proteins and kalium",
+        "Nitrogen, phosphorus and carbon"
+      ],
+      "answerIndex": 0,
+      "explanation": "N = nitrogen, P = phosphorus, K = potassium."
+    },
+    {
+      "question": "Why do farmers use fertilisers?",
+      "options": [
+        "To kill insects that eat their crops",
+        "To replace minerals removed from the soil when crops are harvested",
+        "To give plants more light",
+        "To stop the stomata closing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Harvesting removes minerals from the ground. Fertilisers replace them so future crops don't have a deficiency."
+    }
+  ]
+}

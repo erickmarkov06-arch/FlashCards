@@ -1,0 +1,207 @@
+{
+  "title": "Ecosystem Processes 5: Food Chains and Webs",
+  "subject": "Biology",
+  "description": "Food chains and webs, producers, herbivores, carnivores, predators and prey, energy transfer, interdependence, populations and bioaccumulation.",
+  "author": "L.M.",
+  "tags": ["year-8", "ecosystem-processes", "food-chains", "food-webs"],
+  "cards": [
+    {
+      "front": "Food chain",
+      "back": "A diagram that shows the transfer of energy between organisms",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Food web",
+      "back": "A diagram showing a set of linked food chains",
+      "tags": ["food-webs"]
+    },
+    {
+      "front": "What do the arrows in a food chain show?",
+      "back": "The transfer of energy (stored in food) from one organism to the next",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "What is always the first organism in a food chain?",
+      "back": "A producer",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Herbivore",
+      "back": "An animal that only eats plants",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Carnivore",
+      "back": "An animal that eats other animals",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Omnivore",
+      "back": "An animal that eats both plants and other animals",
+      "hint": "Humans are one.",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Predator",
+      "back": "An animal that eats other animals",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Prey",
+      "back": "An animal that is eaten by another animal",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Top predator",
+      "back": "The last link in a food chain; it is not eaten by any other animal",
+      "hint": "Also called the apex predator.",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "Acacia tree → giraffe → lion: name the producer, herbivore and carnivore.",
+      "back": "Producer: acacia tree. Herbivore: giraffe. Carnivore: lion",
+      "tags": ["food-chains"]
+    },
+    {
+      "front": "How many links do most food chains have?",
+      "back": "Four or five",
+      "tags": ["food-chains", "energy"]
+    },
+    {
+      "front": "Why don't food chains have more than four or five links?",
+      "back": "Too little energy would reach the organisms at the top",
+      "tags": ["food-chains", "energy"]
+    },
+    {
+      "front": "How is energy lost at each level of a food chain?",
+      "back": "It is transferred to the surroundings by heating and as waste products",
+      "tags": ["energy"]
+    },
+    {
+      "front": "About how much energy is passed on to the next level of a food chain?",
+      "back": "Around 10%",
+      "tags": ["energy"]
+    },
+    {
+      "front": "Why are food webs more realistic than food chains?",
+      "back": "Most animals eat more than one type of organism",
+      "tags": ["food-webs"]
+    },
+    {
+      "front": "Interdependence",
+      "back": "The way living organisms depend on each other to survive, grow and reproduce",
+      "hint": "Bees and flowers.",
+      "tags": ["interdependence"]
+    },
+    {
+      "front": "Population",
+      "back": "The number of plants or animals of the same type that live in the same area",
+      "tags": ["interdependence"]
+    },
+    {
+      "front": "What happens to consumer populations if the producer population falls?",
+      "back": "They also fall",
+      "tags": ["interdependence"]
+    },
+    {
+      "front": "If a disease reduced the number of rabbits, what would happen to the foxes that eat them?",
+      "back": "The number of foxes would decrease because they have less to eat",
+      "tags": ["interdependence"]
+    },
+    {
+      "front": "Bioaccumulation",
+      "back": "The build-up of toxic chemicals inside organisms in a food chain",
+      "tags": ["bioaccumulation"]
+    },
+    {
+      "front": "Insecticides",
+      "back": "Chemicals some farmers use to kill insects that eat their crops",
+      "tags": ["bioaccumulation"]
+    },
+    {
+      "front": "Why does insecticide build up to dangerous levels in polar bears?",
+      "back": "Each seal eats lots of fish and each bear eats lots of seals, so the chemical builds up",
+      "tags": ["bioaccumulation"]
+    }
+  ],
+  "questions": [
+    {
+      "question": "What do the arrows in a food chain show?",
+      "options": [
+        "Which animal is bigger",
+        "The transfer of energy from one organism to the next",
+        "Where the animals live",
+        "The direction the animals move"
+      ],
+      "answerIndex": 1,
+      "explanation": "Arrows show energy (stored in food) passing from the organism that is eaten to the one that eats it."
+    },
+    {
+      "question": "In the food chain acacia tree → giraffe → lion, which is the herbivore?",
+      "options": ["Acacia tree", "Lion", "Giraffe", "None of them"],
+      "answerIndex": 2,
+      "explanation": "A herbivore only eats plants. The giraffe eats the acacia tree."
+    },
+    {
+      "question": "What is a top predator?",
+      "options": [
+        "The first organism in a food chain",
+        "An animal that only eats plants",
+        "An animal that is not eaten by any other animal",
+        "The biggest animal in a habitat"
+      ],
+      "answerIndex": 2,
+      "explanation": "The top (apex) predator is always the last link in the food chain."
+    },
+    {
+      "question": "Roughly what percentage of energy passes from one level of a food chain to the next?",
+      "options": ["10%", "50%", "90%", "100%"],
+      "answerIndex": 0,
+      "explanation": "Around 10% is passed on. The rest is lost to the surroundings by heating and as waste products."
+    },
+    {
+      "question": "What is a food web?",
+      "options": [
+        "A diagram showing a set of linked food chains",
+        "A food chain with only three links",
+        "The place where an organism lives",
+        "All the producers in an area"
+      ],
+      "answerIndex": 0,
+      "explanation": "Food webs show feeding relationships more realistically, because most animals eat more than one thing."
+    },
+    {
+      "question": "What is interdependence?",
+      "options": [
+        "When an organism makes its own food",
+        "The build-up of toxic chemicals in a food chain",
+        "The way organisms depend on each other to survive, grow and reproduce",
+        "The role an organism has in an ecosystem"
+      ],
+      "answerIndex": 2,
+      "explanation": "For example, bees depend on flowers for nectar, and flowers depend on bees for pollination."
+    },
+    {
+      "question": "If the population of the producer in a food web falls, what happens to the consumers?",
+      "options": [
+        "Their populations rise",
+        "Their populations also fall",
+        "Nothing happens",
+        "They become producers"
+      ],
+      "answerIndex": 1,
+      "explanation": "The consumers have less food, so their populations fall too."
+    },
+    {
+      "question": "What is bioaccumulation?",
+      "options": [
+        "Energy passing along a food chain",
+        "Plants making glucose",
+        "The build-up of toxic chemicals in organisms in a food chain",
+        "Animals living in the same place at the same time"
+      ],
+      "answerIndex": 2,
+      "explanation": "For example, insecticide builds up from fish to seals to polar bears, reaching dangerous levels."
+    }
+  ]
+}
